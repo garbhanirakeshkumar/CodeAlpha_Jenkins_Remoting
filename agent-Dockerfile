@@ -1,0 +1,12 @@
+FROM eclipse-temurin:21-jre
+
+RUN useradd -m -d /home/jenkins jenkins
+
+RUN mkdir -p /home/jenkins/agent \
+    && chown -R jenkins:jenkins /home/jenkins
+
+USER jenkins
+
+WORKDIR /home/jenkins/agent
+
+CMD ["sleep", "infinity"]

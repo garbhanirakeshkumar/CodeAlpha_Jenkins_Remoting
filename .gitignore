@@ -1,0 +1,9 @@
+.env
+*.pem
+*.key
+*secret*
+credentials.xml
+secrets/
+.jenkins/
+workspace/
+agent.jar
